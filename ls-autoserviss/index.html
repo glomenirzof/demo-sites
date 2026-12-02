@@ -1,2 +1,161 @@
 <!doctype html>
-<html lang="lv"><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Auto Paraugs</title><meta http-equiv="refresh" content="0; url=../auto-paraugs/"><p><a href="../auto-paraugs/">Atvērt parauga lapu</a></p></html>
+<html lang="lv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<!-- head:start (заполняет build.js из config/) -->
+<title>LS Autoserviss: dzinēja remonts Tukumā</title>
+<meta name="description" content="Autoserviss Tukumā: ķēžu un zobsiksnas maiņa, dzinēja remonts, piekare, datordiagnostika.">
+<meta property="og:title" content="LS Autoserviss: dzinēja remonts Tukumā">
+<meta property="og:description" content="Autoserviss Tukumā: ķēžu un zobsiksnas maiņa, dzinēja remonts, piekare, datordiagnostika.">
+<link rel="icon" type="image/png" href="img/favicon.png" data-brand-icon>
+<link rel="preload" as="image" href="img/pagalms.webp" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="fonts/condensed-latin.woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"AutoRepair","name":"LS Autoserviss","telephone":"+37126231114","address":{"@type":"PostalAddress","streetAddress":"Loka ceļš 3","addressLocality":"Tukums","postalCode":"LV-3101","addressCountry":"LV"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"18:00"}]}</script>
+<!-- head:end -->
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#pakalpojumi" data-t="skip"></a>
+<div class="top w"><span data-b="address"></span><span class="open" id="open"></span></div>
+<nav class="w">
+  <a class="logo" href="#sakums"><img data-b-img="logo" src="img/logo.webp" width="320" height="320" alt=""></a>
+  <a class="link" href="#pakalpojumi" data-t="navServices"></a>
+  <a class="link" href="#pieraksts" data-t="navBook"></a>
+  <a class="link" href="#atsauksmes" data-t="navReviews"></a>
+  <a class="link" href="#kontakti" data-t="navContacts"></a>
+  <a class="link" href="#jautajumi" data-t="navFaq"></a>
+  <a class="mlink" href="#pakalpojumi" data-t="mPrices"></a>
+  <a class="mlink" href="#pieraksts" data-t="navBook"></a>
+  <div class="lang" role="group" aria-label="Valoda / Язык">
+    <button type="button" data-lang="lv" lang="lv">LV</button><button type="button" data-lang="ru" lang="ru">RU</button>
+  </div>
+  <a class="btn tel" data-tel data-b="phone"></a>
+</nav>
+<main id="sakums">
+<header class="hero w">
+  <div class="ph"><img data-photo="hero" src="img/pagalms.webp" width="1200" height="1600" alt="" fetchpriority="high"></div>
+  <div class="copy">
+    <h1><span data-t="h1a"></span> <em data-t="h1b"></em></h1>
+    <p id="lead"></p>
+    <div class="act">
+      <a class="btn" href="#pakalpojumi" data-t="toCalc"></a>
+      <a class="btn ghost" data-wa data-t="writeWa" target="_blank" rel="noopener"></a>
+    </div>
+    <div class="rate"><svg class="stars" viewBox="0 0 108 20" aria-hidden="true">
+      <defs><path id="st" d="M10 1l2.6 5.8 6.4.7-4.8 4.3 1.3 6.3L10 14.9l-5.5 3.2 1.3-6.3L1 7.5l6.4-.7z"/><clipPath id="s48"><rect width="104" height="20"/></clipPath></defs>
+      <g fill="#4a4b52"><use href="#st"/><use href="#st" x="22"/><use href="#st" x="44"/><use href="#st" x="66"/><use href="#st" x="88"/></g>
+      <g fill="#ffc23c" clip-path="url(#s48)"><use href="#st"/><use href="#st" x="22"/><use href="#st" x="44"/><use href="#st" x="66"/><use href="#st" x="88"/></g></svg>
+      <span id="rating"></span></div>
+  </div>
+</header>
+
+<section class="calc w" id="pakalpojumi" aria-labelledby="calcTitle">
+  <div class="tabs" id="tabs" role="tablist"></div>
+  <div class="panel">
+    <div class="list">
+      <h2 id="calcTitle" data-t="calcTitle"></h2>
+      <p class="example" data-t="example"></p>
+      <div id="rows" role="tabpanel"></div>
+      <p class="note" id="groupNote"></p>
+    </div>
+    <aside class="sheet">
+      <div class="stick">
+        <h3 data-t="sheet"></h3>
+        <p class="empty" data-t="sheetEmpty"></p>
+        <ul id="picked"></ul>
+        <div class="sum" aria-live="polite"><span data-t="total"></span><b id="sum"></b></div>
+        <p class="small" data-t="totalNote"></p>
+        <p class="small" id="hourNote" data-t="hourNote" hidden></p>
+        <a class="btn" id="sendList" data-t="sendList" target="_blank" rel="noopener"></a>
+        <a class="under" href="#pieraksts" data-t="toBook"></a>
+        <button type="button" class="under" id="clear" data-t="clear"></button>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="book w" id="pieraksts" aria-labelledby="bookTitle">
+  <div class="side">
+    <h2 class="big" id="bookTitle" data-t="bookTitle"></h2>
+    <p class="lead" data-t="bookLead"></p>
+    <div class="chat"><span data-t="preview"></span><div class="bubble" id="bubble"></div></div>
+    <p class="or"><span data-t="orCall"></span> <a class="num" data-tel data-b="phoneShort"></a></p>
+  </div>
+  <form id="form" novalidate>
+    <label><span data-t="fCar"></span><input id="car" autocomplete="off" maxlength="80" data-ph="fCarPh"></label>
+    <label><span data-t="fWhat"></span><textarea id="what" rows="3" maxlength="500" data-ph="fWhatPh"></textarea></label>
+    <div class="chips" id="chips"></div>
+    <fieldset><legend data-t="fDay"></legend><div class="days" id="days"></div><p class="small" data-t="dayNote"></p></fieldset>
+    <a class="btn wide" id="sendBook" data-t="openWa" target="_blank" rel="noopener"></a>
+  </form>
+</section>
+
+<section class="works w" aria-labelledby="worksTitle">
+  <h2 class="big" id="worksTitle" data-t="worksTitle"></h2>
+  <div class="mosaic" id="mosaic"></div>
+</section>
+
+<section class="rev" id="atsauksmes" aria-labelledby="revTitle">
+  <div class="shot"><img data-photo="reviews" width="1000" height="1333" loading="lazy" alt=""></div>
+  <div class="quotes">
+    <h2 id="revTitle" data-t="revTitle"></h2>
+    <figure aria-live="polite"><blockquote id="quote"></blockquote><figcaption id="who"></figcaption></figure>
+    <div class="names" id="names"></div>
+    <a class="under" data-reviews data-t="revAll" target="_blank" rel="noopener"></a>
+  </div>
+</section>
+
+<section class="find w" id="kontakti" aria-labelledby="findTitle"><div class="box">
+  <div class="card">
+    <h2 class="big" id="findTitle" data-t="findTitle"></h2>
+    <address data-b="address"></address>
+    <p class="open dark" id="open2"></p>
+    <table><tr><th scope="row" data-t="weekdays"></th><td data-hours></td></tr><tr><th scope="row" data-t="weekend"></th><td data-t="closed"></td></tr></table>
+    <a class="map" data-route data-t="route" target="_blank" rel="noopener"></a>
+    <a class="map" data-waze data-t="waze" target="_blank" rel="noopener"></a>
+  </div>
+  <div class="place" id="place">
+    <img data-photo="building" width="1400" height="1050" loading="lazy" alt="">
+    <div class="mapbtn"><button type="button" class="btn" id="showMap" data-t="showMap"></button><span data-t="mapNote"></span></div>
+  </div>
+</div></section>
+
+<section class="faq w" id="jautajumi" aria-labelledby="faqTitle">
+  <h2 class="big" id="faqTitle" data-t="faqTitle"></h2>
+  <div id="faq"></div>
+</section>
+</main>
+
+<footer class="w">
+  <a class="logo" href="#sakums"><img data-b-img="logo" src="img/logo.webp" width="320" height="320" alt="" loading="lazy"></a>
+  <div><h3 data-t="reqTitle"></h3><dl id="req"></dl></div>
+  <div class="fc"><span data-b="address"></span><a class="tel" data-tel data-b="phone"></a><a class="under" href="privacy.html" data-t="privacy"></a></div>
+</footer>
+
+<div class="bar">
+  <div class="barsum" id="barsum" hidden><a href="#picked" id="barcount"></a><a class="btn" id="barSend" target="_blank" rel="noopener">WhatsApp</a></div>
+  <div class="barmain" id="barmain"><a class="btn" data-tel data-t="call"></a><a class="btn ghost" data-wa target="_blank" rel="noopener">WhatsApp</a></div>
+</div>
+
+<button type="button" class="botbtn" id="botbtn" aria-expanded="false" aria-controls="bot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span data-t="botOpen"></span></button>
+<div class="bot" id="bot" role="dialog" aria-labelledby="botTitle" hidden>
+  <header><div><h2 id="botTitle" data-t="botTitle"></h2><p data-t="botNote"></p></div><button type="button" id="botx" aria-label="×">×</button></header>
+  <div class="log" id="log" aria-live="polite"></div>
+  <div class="quick" id="quick"></div>
+  <form id="ask"><input id="q" maxlength="120" autocomplete="off" data-ph="botPh" data-al="botPh"><button class="btn" data-t="botSend"></button></form>
+</div>
+
+<dialog id="zoom"><img alt=""><form method="dialog"><button class="btn" data-t="close"></button></form></dialog>
+
+<!-- noscript:start -->
+<noscript><div class="nojs"><strong>LS Autoserviss</strong> · Loka ceļš 3, Tukums, LV-3101 · <a href="tel:+37126231114">+371 26 231 114</a> · <a href="https://wa.me/37126231114">WhatsApp</a></div></noscript>
+<!-- noscript:end -->
+<script src="config/brand.js" defer></script>
+<script src="config/prices.js" defer></script>
+<script src="config/texts.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

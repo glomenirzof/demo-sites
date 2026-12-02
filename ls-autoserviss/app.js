@@ -255,7 +255,7 @@
     $('[data-waze]').href = 'https://waze.com/ul?q=' + encodeURIComponent(B.address) + '&navigate=yes';
     $('#lead').textContent = B.slogan[lang];
     $$('[data-hours]').forEach(function (e) { e.textContent = clock(B.hours.open) + '–' + clock(B.hours.close); });
-    $('#rating').textContent = t.rating;
+    $('#rating').textContent = t.rating.replace('{v}', String(B.rating.value).replace('.', ',')).replace('{n}', B.rating.count);
     drawStatus(); drawTabs(); drawRows(); drawSheet(); drawForm(); drawBubble(); drawWorks(); drawReview(); drawFaq(); reqList($('#req')); drawBot();
   }
 

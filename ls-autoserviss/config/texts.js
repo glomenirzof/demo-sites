@@ -7,7 +7,7 @@ window.TEXTS = {
     navServices: 'Pakalpojumi un cenas', mPrices: 'Cenas', navBook: 'Pieraksts', navReviews: 'Atsauksmes', navContacts: 'Kontakti', navFaq: 'Jautājumi',
     h1a: 'Dzinēja remonts', h1b: '{city}',
     toCalc: 'Aprēķināt cenu', writeWa: 'Rakstīt WhatsApp', call: 'Zvanīt',
-    rating: 'Parauga lapa: izdomāts serviss',
+    rating: '{v} no 5, {n} atsauksmes Google kartēs',
     openNow: 'Šobrīd atvērts līdz {t}',
     closedNow: 'Šobrīd slēgts. Atvērsim {when} {t}',
     today: 'šodien', tomorrow: 'rīt',
@@ -15,7 +15,7 @@ window.TEXTS = {
     dayShort: ['Sv', 'P', 'O', 'T', 'C', 'Pk', 'S'],
 
     calcTitle: 'Izvēlieties darbus un redziet aptuveno summu',
-    example: 'Cenas šajā lapā ir piemērs, nevis īsts cenrādis. Īsto cenu jautājiet pa tālruni vai WhatsApp.',
+    example: 'Cenas šajā lapā ir piemērs, nevis {name} cenrādis. Īsto cenu jautājiet pa tālruni vai WhatsApp.',
     groups: { engine: 'Dzinējs', susp: 'Piekare', diag: 'Diagnostika', other: 'Bremzes un sajūgs' },
     groupNote: {
       engine: 'Cenā tikai darbs, rezerves daļas atsevišķi.',
@@ -40,8 +40,8 @@ window.TEXTS = {
     preview: 'Tā izskatīsies jūsu ziņa', openWa: 'Atvērt WhatsApp', orCall: 'Vai zvaniet',
     msgHi: 'Labdien!', msgCar: 'Auto', msgWhat: 'Kas noticis', msgDay: 'Vēlamā diena', msgWorks: 'Darbi', msgTotal: 'Aptuveni kopā', msgExample: 'pēc piemēra cenām lapā',
 
-    worksTitle: 'Darbu foto', zoom: 'Palielināt foto', close: 'Aizvērt',
-    revTitle: 'Atsauksmju piemēri', revSource: 'piemēra atsauksme, nav īsta', revAll: 'Atvērt Google kartes', translated: '',
+    worksTitle: 'No mūsu servisa', zoom: 'Palielināt foto', close: 'Aizvērt',
+    revTitle: 'Ko raksta klienti', revSource: 'atsauksme Google kartēs', revAll: 'Visas atsauksmes Google kartēs', translated: '',
 
     findTitle: 'Kā mūs atrast', weekdays: 'Pirmdiena–piektdiena', weekend: 'Sestdiena, svētdiena', closed: 'slēgts',
     route: 'Maršruts Google kartēs', waze: 'Atvērt Waze', showMap: 'Rādīt karti', mapNote: 'Karti ielādē Google, tikai pēc nospiešanas.',
@@ -105,7 +105,7 @@ window.TEXTS = {
     navServices: 'Услуги и цены', mPrices: 'Цены', navBook: 'Запись', navReviews: 'Отзывы', navContacts: 'Контакты', navFaq: 'Вопросы',
     h1a: 'Ремонт двигателя', h1b: '{city}',
     toCalc: 'Посчитать цену', writeWa: 'Написать в WhatsApp', call: 'Позвонить',
-    rating: 'Страница-пример: сервис выдуманный',
+    rating: '{v} из 5, {n} отзыва в Google Картах',
     openNow: 'Сейчас открыто до {t}',
     closedNow: 'Сейчас закрыто. Откроем {when} в {t}',
     today: 'сегодня', tomorrow: 'завтра',
@@ -113,7 +113,7 @@ window.TEXTS = {
     dayShort: ['Вс', 'Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб'],
 
     calcTitle: 'Отметьте работы и увидите примерную сумму',
-    example: 'Цены на этой странице взяты для примера, это не настоящий прайс. Настоящую цену спрашивайте по телефону или в WhatsApp.',
+    example: 'Цены на этой странице взяты для примера, это не прайс {name}. Настоящую цену спрашивайте по телефону или в WhatsApp.',
     groups: { engine: 'Двигатель', susp: 'Подвеска', diag: 'Диагностика', other: 'Тормоза и сцепление' },
     groupNote: {
       engine: 'В цене только работа, запчасти отдельно.',
@@ -138,8 +138,8 @@ window.TEXTS = {
     preview: 'Так будет выглядеть ваше сообщение', openWa: 'Открыть WhatsApp', orCall: 'Или позвоните',
     msgHi: 'Здравствуйте!', msgCar: 'Машина', msgWhat: 'Что случилось', msgDay: 'Удобный день', msgWorks: 'Работы', msgTotal: 'Примерно всего', msgExample: 'по ценам-примерам с сайта',
 
-    worksTitle: 'Фото работ', zoom: 'Увеличить фото', close: 'Закрыть',
-    revTitle: 'Примеры отзывов', revSource: 'пример отзыва, не настоящий', revAll: 'Открыть Google Карты', translated: '',
+    worksTitle: 'Из нашего сервиса', zoom: 'Увеличить фото', close: 'Закрыть',
+    revTitle: 'Что пишут клиенты', revSource: 'отзыв в Google Картах', revAll: 'Все отзывы в Google Картах', translated: 'Перевод с латышского.',
 
     findTitle: 'Как нас найти', weekdays: 'Понедельник–пятница', weekend: 'Суббота, воскресенье', closed: 'закрыто',
     route: 'Маршрут в Google Картах', waze: 'Открыть Waze', showMap: 'Показать карту', mapNote: 'Карту загружает Google, только после нажатия.',
